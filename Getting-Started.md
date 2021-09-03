@@ -15,6 +15,10 @@ Keep looking through the wiki to learn about Squidnodes, or access the external 
 
 > [The Cutting Room Floor](https://tcrf.net/Splatoon_2) : Information about deeper game mechanics and unused assets from Splatoon 1 & 2.
 
+# Terms Of Use
+1. DO NOT REDISTRIBUTE, Link back to the original download page only.
+2. Give credit when sharing creations made with Squidnodes.
+3. Do not claim that Squidnodes belongs to, or was created by you.
 
 # Downloading Squidnodes
 
@@ -33,3 +37,13 @@ The Squidnodes addon works a bit differently than other addons. This is to simpl
 9. Import your model and set it up as you wish
 10. In the shader editor, search for "Squidnodes" in the "Add" dropdown menu
 11. If all goes well, you should see the addon's shaders right there!
+
+# Credits and Special Thanks
+
+## Content
+Original Shaders by Neemis, AKA u/veemo_o3o on Reddit.
+Nodegroups and UI by Me.
+
+## Testing
+Initial Testing and Tweaking by Me.
+Pre-Release Testing by Neemis and Discord Users Team Marie and Stuffles.
