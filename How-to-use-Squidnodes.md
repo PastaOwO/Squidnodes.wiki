@@ -29,3 +29,6 @@ The Ink BSDF is used to create the ink splatters on models that can be seen in S
 > 8. Go ahead and change the node settings until the material looks good.
 
 Ta Da! All done.
+
+## Shiny BSDF
+?
