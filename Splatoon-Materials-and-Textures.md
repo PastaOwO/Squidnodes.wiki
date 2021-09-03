@@ -75,4 +75,63 @@ Alpha textures add transparency to areas of a model. They are often used to hide
 
 > Color Space: sRGB
 
-Emission textures create a "glow" on certain areas of the model. Occasionally, they use a different UV map than the Albedo texture.
+Emission textures create a "glow" on certain areas of the model. Occasionally, they use a different UV map than the Albedo texture, or are treated like HLT textures.
+
+## Transmission Texture
+
+> Filename: "trm"
+
+> Color Space: Raw/sRGB
+
+Transmission textures come in two types: glassy and subsurface. 
+
+Glassy transmission textures are often colourful, and should be set to sRGB. They are often used to add color tinting to Thickness textures, either directly or through a Team Color-like system.
+Subsurface transmission textures are used to fake subsurface scattering effects on things like skin. They are typically grayscale, and should be set to Raw. They can be adjusted to change the color and intensity of the subsurface effect.
+
+## Thickness Texture
+
+> Filename: "thc"
+
+> Color Space: Raw
+
+Thickness textures are used to dictate the intensity of glassy transmission on a model.
+
+## Highlight Texture
+
+> Filename: "hlt"
+
+> Color Space: sRGB
+
+Highlight textures are used to create an extra-shiny surface, and look like a colored circle/sphere. They use a special method of texture wrapping that is also found on Lightwarp textures and the occasional Emission texture.
+
+## Lightwarp Textures
+
+> Filename: "rft"
+
+> Color Space: sRGB
+
+Lightwarp textures create a fresnel-like effect on shiny surfaces, and dictate the color of the effect. 
+
+## Mask Textures
+
+> Filename: "fxm/hlm"
+
+> Color Space: Raw
+
+Mask textures are used to dictate the placement of other effect textures, such as Lightwarp and Highlight textures. Textures with the fxm file name are general purpose and vary in use, whereas hlm textures are specifically used to mask Lightwarp textures.
+
+## Ink Textures
+
+> Filename: "2cl"
+
+> Color Space: Raw
+
+Ink textures are used to create the splatters of ink on clothing or other objects that are so iconic to Splatoon. They sometimes use a different UV map than the base texture.
+
+## Special Effect Textures
+
+> Filename: Varies, but often "mtla" or "mtlb"
+
+> Color Space: Raw/sRGB
+
+These textures have a number of uses. They can be emission masks, general masks, or any other manner of effects. Generally, the use a different UV map than the base texture.
