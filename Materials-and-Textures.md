@@ -12,14 +12,15 @@ Essentially, a color space is a way for software to interpret color data. Blende
 To set the color space of the texture, locate your image texture in the shader editor and expand it. Down the bottom of the node, there will be a small dropdown menu, providing a number of color spaces. 
 
 
-
 # PBR Texture Breakdown
+
 ## Albedo Textures
-> Filename: "alb"
+
+> Filename: "alb/mlt"
 
 > Colour Space: sRGB
 
-Albedo textures are also known as base color textures, and essentially do just that. Almost every model has one.
+Albedo textures are also known as base color textures, and essentially do just that. Almost every model has one. Textures with mlt in the name are secondary Albedo textures, and are used to add additional detail to a model.
 
 ## Team Color Textures
 
@@ -130,7 +131,7 @@ Ink textures are used to create the splatters of ink on clothing or other object
 
 ## Special Effect Textures
 
-> Filename: Varies, but often "mtla" or "mtlb"
+> Filename: Varies, but often "mtla/mltb"
 
 > Color Space: Raw/sRGB
 
