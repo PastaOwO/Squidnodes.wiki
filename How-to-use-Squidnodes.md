@@ -38,4 +38,10 @@ Ta Da! All done.
 
 The Effect BSDF is used to add shiny Fresnel-like highlights and other effects as seen particularly clearly on the Squid Sister's Dresses. A comparison of the dresses with and without the Effect BSDF applied is shown below:
 
-![With Effects](https://user-images.githubusercontent.com/88918852/132159416-a6a8293a-63db-4408-af3e-8b832169a558.png)
+![With Effects](https://user-images.githubusercontent.com/88918852/132159416-a6a8293a-63db-4408-af3e-8b832169a558.png) ![Without Effects](https://user-images.githubusercontent.com/88918852/132159535-6dc0baf2-0239-4ada-a961-1a0f4ad199e7.png)
+
+If you don't want to tint the Effect BSDF's output, plug the hlt texture into the "HLT Tint" input along with the standard hlt input. The Effect BSDF almost always goes hand in hand with the FX Transform node group. For more info on how to use the Effect BSDF, go to the "Node Setups" page of this wiki.
+
+## Emission BSDF
+> ![Emission BSDF](https://user-images.githubusercontent.com/88918852/132159866-fc106487-74e2-446f-a0ea-1275f605f04e.png)
+
