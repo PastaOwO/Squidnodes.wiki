@@ -121,6 +121,8 @@ Lightwarp textures create a fresnel-like effect on shiny surfaces, and dictate t
 
 Mask textures are used to dictate the placement of other effect textures, such as Lightwarp and Highlight textures. Textures with the fxm file name are general purpose and vary in use, whereas hlm textures are specifically used to mask Lightwarp textures.
 
+Some gear uses mask textures for transmission placement. In this case, plug the mask into the "Transmission Type" node group.
+
 ## Ink Textures
 
 > Filename: "2cl"
