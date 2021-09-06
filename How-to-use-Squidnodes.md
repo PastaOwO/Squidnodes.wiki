@@ -4,15 +4,16 @@ The basic setup of the Squidnodes addon uses a main node group for almost everyt
 # The Nodes
 
 ## Splatoon BSDF
-> ![Splatoon BSDF](https://user-images.githubusercontent.com/88918852/131938519-7a326e4a-538a-48cf-bd86-da07b1626c87.png)
+> ![Splatoon BSDF](https://user-images.githubusercontent.com/88918852/132158611-f92ab378-b5c6-4011-aa88-16fb933c023c.png)
 
-The Splatoon BSDF is essentially a general use shader. It includes all of the most common texture types for Splatoon models, and allows customisation and recoloring of textures. Essentially, it is used by importing the image textures for the model, setting the correct colour space for each one, and plugging them in where they should go. 
+The Splatoon BSDF the general use shader of Squidnodes. It includes all of the most common texture types for Splatoon models, and allows customisation and recoloring of textures. Essentially, it is used by importing the image textures for the model, setting the correct colour space for each one, and plugging them in where they should go.
+The "Team Color" input is only used if a Team Color Texture is present, whereas the "Color" input can be used to tint the entire material.
 When using alpha textures, remember to change the material settings so they work correctly, either by using Alpha Clip or Alpha Blend.
 
 ## Transmission BSDF
-> ![Transmission BSDF](https://user-images.githubusercontent.com/88918852/131939645-75d74eb9-8304-42ef-90e4-0951093e7ef0.png)
+> ![Transmission BSDF]()
 
-The Transmission BSDF provides both glassy and subsurface transmission in one node. To change between the two, drag the "Transmission Type" slider.
+The Transmission BSDF provides both glassy and subsurface transmission in one node. To change between the two, drag the "Transmission Type" slider, 
 
 ## Ink BSDF
 > ![Ink BSDF](https://user-images.githubusercontent.com/88918852/131939876-e7cb7378-5113-4024-a9c1-d79bd77bd2ba.png)
