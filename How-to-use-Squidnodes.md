@@ -1,7 +1,7 @@
 # Basic Principles
 The basic setup of the Squidnodes addon uses a main node group for almost everything, but also has the capacity to be combined with other nodegroups for effects like Transmission, Emission and others.
 
-# The Nodes
+# Shaders
 
 ## Splatoon BSDF
 > ![Splatoon BSDF](https://user-images.githubusercontent.com/88918852/132158611-f92ab378-b5c6-4011-aa88-16fb933c023c.png)
@@ -43,5 +43,48 @@ The Effect BSDF is used to add shiny Fresnel-like highlights and other effects a
 If you don't want to tint the Effect BSDF's output, plug the hlt texture into the "HLT Tint" input along with the standard hlt input. The Effect BSDF almost always goes hand in hand with the FX Transform node group. For more info on how to use the Effect BSDF, go to the "Node Setups" page of this wiki.
 
 ## Emission BSDF
-> ![Emission BSDF](https://user-images.githubusercontent.com/88918852/132159866-fc106487-74e2-446f-a0ea-1275f605f04e.png)
+> ![Emission BSDF](https://user-images.githubusercontent.com/88918852/132159917-670c4c4f-e22f-451f-8c02-43d00f8cc9b9.png)
 
+The Emission BSDF creates "Glowy" areas on a model. Both intensity and color of emission can be controlled through this node, but keep in mind that some models use a different UV map for emission textures. For more info on this, see the "Node Setups" page of the Squidnodes wiki.
+
+## Lightwarp BSDF
+> ![Lightwarp BSDF](https://user-images.githubusercontent.com/88918852/132160092-cd00bca1-c0bd-493a-be36-b7586384979b.png)
+
+The Lightwarp BSDF allows the use of rft/lightwarp textures on a model. Essentially, these are fresnel textures, and the Lightwarp BSDF provides controls for the intensity of the effect. Rft textures are fairly uncommon on Splatoon models.
+
+# Teamcoloring
+
+## Eye Color
+> ![Eye Color](https://user-images.githubusercontent.com/88918852/132160481-9e3114f6-5e66-4752-a204-0a5be3dd066a.png)
+
+Eyes in Splatoon use a different method of Team Color texturing than other models, so this node group facilitates recolouring eyes without excessive amounts of nodes outside the node groups.
+
+## Eyebrow/Mouth Color
+> ![Eyebrow/Mouth Color](https://user-images.githubusercontent.com/88918852/132160816-cd5a9424-82cd-43eb-83bd-113d1c352854.png)
+
+Splatoon Player Models use one set of textures for all eyebrows/mouths, no matter the gender/species of the model. This group has these textures embedded, so all you need to do is choose the colours. 
+
+This system is not used for Non-Player Models, whose mouths use their skin material and eyebrows use their hair material.
+
+# Adjustments
+
+## FX Transform
+> ![FX Transform](https://user-images.githubusercontent.com/88918852/132161131-98605f5f-2631-4ae0-86cc-d858ab917495.png)
+
+FX Transform is a crucial node group, used in many models. It is responsible for many textures, most notably hlt textures. To use it, plug the node's "Vector" output into the "Vector" input of the applicable image texture/s, like so:
+
+![FX Transform Setup](https://user-images.githubusercontent.com/88918852/132161354-200ed5c8-02b2-43cc-9892-d6d5abc65212.png)
+
+The "Normal Map" input won't always be used, try using FX transform with and without the normal map connected to see what looks best. More info can be found on the "Node Setups" page of this wiki.
+
+You can also use the "FX Adjust" sliders to tweak the location of effects as needed.
+
+## Eye Transform
+> ![Eye Transform](https://user-images.githubusercontent.com/88918852/132161747-e6de6676-bbd6-4ce4-afb7-01d506c3c8c8.png)
+
+The Eye Transform node group is simply used to change the direction of the model's eyes instead of eye bones. Funnily enough, a lack of eye bones is very unusual in a videogame. It is plugged into the "Vector" inputs of every image texture of the eye material, with the exception of mlta textures which are attached to an FX Transform node in eyes.
+
+## Alpha Combine
+> ![Alpha Combine](https://user-images.githubusercontent.com/88918852/132162114-1da57f33-e915-4cc5-bbf0-244a401f6883.png)
+
+Alpha textures are used to hide parts of a model to prevent clipping. Often more than one need to be used, and the Alpha Combine node group can combine up to three of these alpha textures. More can be combined if several Alpha Combine node groups are chained together.
