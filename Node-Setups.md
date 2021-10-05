@@ -32,4 +32,9 @@ Notes:
 
 ## Hair Materials
 
-![Hair Material 1](
+![Hair Material 1](https://user-images.githubusercontent.com/88918852/135976584-e469a613-7e3a-47ca-aab0-28ac34287a82.png)
+
+_Standard Hair Material_
+
+Notes:
+* Some hair materials contain HLT textures or Lightw
