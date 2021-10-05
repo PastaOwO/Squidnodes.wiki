@@ -42,8 +42,8 @@ The Squidnodes addon works a bit differently than other addons. This is to simpl
 
 ## Content
 Original Shaders by Neemis, AKA u/veemo_o3o on Reddit.
-Nodegroups and UI by Me.
+Nodegroups and Additional Improvements by Me.
 
 ## Testing
 Initial Testing and Tweaking by Me.
-Pre-Release Testing by Neemis and Discord Users Team Marie and Stuffles.
+Pre-Release Testing by Neemis and Discord Users TeamMarie and Stuffles.
