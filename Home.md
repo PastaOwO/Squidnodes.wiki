@@ -45,5 +45,5 @@ Original Shaders by Neemis, AKA u/veemo_o3o on Reddit.
 Nodegroups and Additional Improvements by Me.
 
 ## Testing
-Initial Testing and Tweaking by Me.
+Initial Addon Testing by Me.
 Pre-Release Testing by Neemis and Discord Users TeamMarie and Stuffles.
