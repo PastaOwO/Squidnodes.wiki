@@ -11,7 +11,7 @@ The "Team Color" input is only used if a Team Color Texture is present, whereas 
 When using alpha textures, remember to change the material settings so they work correctly, either by using Alpha Clip or Alpha Blend.
 
 ## Transmission BSDF
-> ![Transmission BSDF](https://user-images.githubusercontent.com/88918852/132158878-732c3ba3-c8fb-472b-9143-15ea6a0b05c4.png)
+> ![Transmission BSDF](https://user-images.githubusercontent.com/88918852/152088983-a59185bd-9114-46a1-9a33-69bde767508d.png)
 
 The Transmission BSDF provides both glassy and subsurface transmission in one node. To change between the two, drag the "Transmission Type" slider, with a value of 0 representing subsurface and 1 representing glassy transmission types respectively.
 
