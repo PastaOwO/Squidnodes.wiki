@@ -7,7 +7,7 @@ Each of these textures has a filename associated with them, and they each need t
 
 # Color Space
 One of the main aspects of handling files is ensuring that they are the set to correct color space. 
-Essentially, a color space is a way for software to interpret color data. Blender provides a number of these, but only two are actually used with Splatoon textures, sRGB and Raw.
+Essentially, a color space is a way for software to interpret color data. Blender provides a number of these, but only two are actually used with Splatoon textures, sRGB and Non-Color.
 
 To set the color space of the texture, locate your image texture in the shader editor and expand it. Down the bottom of the node, there will be a small dropdown menu, providing a number of color spaces. 
 
@@ -26,7 +26,7 @@ Albedo textures are also known as base color textures, and essentially do just t
 
 > Filename: "tcl"
 
-> Color Splace: Raw
+> Color Splace: Non-Color
 
 Team Color textures are used to apply color to certain areas of a model in addition to Albedo textures. 
 
@@ -42,7 +42,7 @@ Ambient Occlusion (or AO for short) is used to add additional shadows to a model
 
 > Filename: "mtl"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
 Metalness textures dictate how metallic parts of the model are. A very metallic shiny gray surface would look like stainless steel or silver, whereas a non-metallic version of the same surface would look like plastic.
 
@@ -50,7 +50,7 @@ Metalness textures dictate how metallic parts of the model are. A very metallic 
 
 > Filename: "rgh"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
 Roughness textures outline how shiny or matte areas of a model are.
 
@@ -58,7 +58,7 @@ Roughness textures outline how shiny or matte areas of a model are.
 
 > Filename: "nrm/mfk"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
 Normal textures provide additional detail to a model's geometry, frequently used for clothing wrinkles and other fine detail. Textures with "mfk" in their filenames are Secondary Normal textures, and have specialised uses including glittery textures.
 
@@ -66,7 +66,7 @@ Normal textures provide additional detail to a model's geometry, frequently used
 
 > Filename: Varies
 
-> Color Space: Raw/sRGB
+> Color Space: Non-Color/sRGB
 
 Alpha textures add transparency to areas of a model. They are often used to hide parts of the body to reduce clipping. They can also be embedded in Albedo textures.
 
@@ -82,20 +82,19 @@ Emission textures create a "glow" on certain areas of the model. Occasionally, t
 
 > Filename: "trm"
 
-> Color Space: Raw/sRGB
+> Color Space: Non-Color
 
 Transmission textures come in two types: glassy and subsurface. 
 
-Glassy transmission textures are often colourful, and should be set to sRGB. They are often used to add color tinting to Thickness textures, either directly or through a Team Color-like system.
-Subsurface transmission textures are used to fake subsurface scattering effects on things like skin. They are typically grayscale, and should be set to Raw. They can be adjusted to change the color and intensity of the subsurface effect.
+Transmission textures are used to fake subsurface scattering effects on things like skin on a model. 
 
 ## Thickness Texture
 
 > Filename: "thc"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
-Thickness textures are used to dictate the intensity of glassy transmission on a model.
+Thickness textures are used to dictate the secondary intensity of transmission on a model.
 
 ## Highlight Texture
 
@@ -117,17 +116,17 @@ Lightwarp textures create a fresnel-like effect on shiny surfaces, and dictate t
 
 > Filename: "fxm/hlm"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
 Mask textures are used to dictate the placement of other effect textures, such as Lightwarp and Highlight textures. Textures with the fxm file name are general purpose and vary in use, whereas hlm textures are specifically used to mask Lightwarp textures.
 
-Some gear uses mask textures for transmission placement. In this case, plug the mask into the "Transmission Type" node group.
+Some gear uses mask textures for transmission placement. In this case, plug the mask into the "Transmission Type" node group of the Transmission BSDF and set the "Thickness Invert" slider to 1.
 
 ## Ink Textures
 
 > Filename: "2cl"
 
-> Color Space: Raw
+> Color Space: Non-Color
 
 Ink textures are used to create the splatters of ink on clothing or other objects that are so iconic to Splatoon. They sometimes use a different UV map than the base texture.
 
@@ -135,6 +134,6 @@ Ink textures are used to create the splatters of ink on clothing or other object
 
 > Filename: Varies, but often "mtla/mltb"
 
-> Color Space: Raw/sRGB
+> Color Space: Non-Color/sRGB
 
 These textures have a number of uses. They can be emission masks, general masks, or any other manner of effects. Generally, the use a different UV map than the base texture.
