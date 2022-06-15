@@ -82,9 +82,7 @@ Emission textures create a "glow" on certain areas of the model. Occasionally, t
 
 > Filename: "trm"
 
-> Color Space: Non-Color
-
-Transmission textures come in two types: glassy and subsurface. 
+> Color Space: sRGB
 
 Transmission textures are used to fake subsurface scattering effects on things like skin on a model. 
 
