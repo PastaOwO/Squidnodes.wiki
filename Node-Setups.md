@@ -4,16 +4,12 @@
 ![Standard Material 1](https://user-images.githubusercontent.com/88918852/135979330-ab74796d-1469-4c4e-bbdd-8c0403f1b2d2.png)
 
 ## Skin Materials
-![Skin Material 1](https://user-images.githubusercontent.com/88918852/135957142-e6f7c858-2cf1-440d-b769-d7e3fda037be.png)
+![Skin Material](https://user-images.githubusercontent.com/88918852/173732521-7eedd530-6d39-429d-a120-c7cf12a66c42.png)
 
 _Skin Material_
 
-![Skin Material 2](https://user-images.githubusercontent.com/88918852/135957429-b9cca08d-ca6b-4cb6-b4fb-5f6528dd1ecb.png)
-
-_Eyelid Material_
-
 Notes:
-* The "Color" input in this case provides a way to tint/color the skin.
+* The "Tint" input in this case provides a way to tint/color the skin.
 * If the Transmission effect is not showing, slide the "THC Invert" slider to the opposite position.
 * Ensure that all materials on the body/eyelids are set to "Alpha Clip".
 
