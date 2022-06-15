@@ -14,15 +14,12 @@ Notes:
 * Ensure that all materials on the body/eyelids are set to "Alpha Clip".
 
 ## Eye Materials
-![Eye Material 1](https://user-images.githubusercontent.com/88918852/135958265-ed79dfdf-9e23-4d4e-983e-939169b052e6.png)
 
-_Player Eye Material_
-
-![Eye Material 2](https://user-images.githubusercontent.com/88918852/135958316-7c6ee989-6c45-490e-9464-c8cb158327c7.png)
+![Eye Material 1](https://user-images.githubusercontent.com/88918852/135958316-7c6ee989-6c45-490e-9464-c8cb158327c7.png)
 
 _Callie/Marie Eye Material_
 
-![Eye Material 3](https://user-images.githubusercontent.com/88918852/135958378-a4f788d8-c216-4b3b-be7b-e3879fed52e7.png)
+![Eye Material 2](https://user-images.githubusercontent.com/88918852/135958378-a4f788d8-c216-4b3b-be7b-e3879fed52e7.png)
 
 _Marina/Pearl Eye Material_
 
