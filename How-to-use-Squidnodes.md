@@ -108,6 +108,6 @@ Hint: If the whole model looks shadowed, increase the Blue Invert slider to 1, a
 # Legacy
 
 ## LegacyHair
-![LegacyHair](https://user-images.githubusercontent.com/88918852/189511845-e42220f2-30fb-489c-8b61-daf93c65c0fe.png)
+> ![LegacyHair](https://user-images.githubusercontent.com/88918852/189511845-e42220f2-30fb-489c-8b61-daf93c65c0fe.png)
 
 Splatoon 2 player models use a different hair system than Splatoon 3 models, and this node group is used for them.
