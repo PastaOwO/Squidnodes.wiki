@@ -96,7 +96,7 @@ Thickness textures are used to dictate the secondary intensity of transmission o
 
 ## Highlight Texture
 
-> Filename: "hlt"
+> Filename: "hlt/mac"
 
 > Color Space: sRGB
 
